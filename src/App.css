@@ -1,0 +1,87 @@
+/* General Container */
+/* Container & layout */
+.container {
+  max-width: 700px;
+  margin: 50px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  background: #f4f6f8;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  text-align: center;
+  color: #333;
+}
+
+/* Header */
+header h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  color: #004080;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.btn {
+  padding: 14px 28px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+  transition: background-color 0.3s ease, transform 0.15s ease;
+}
+
+.submit-btn {
+  background-color: #007acc;
+  color: white;
+}
+
+.submit-btn:hover {
+  background-color: #005fa3;
+  transform: translateY(-2px);
+}
+
+.view-btn {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.view-btn:hover {
+  background-color: #bdbdbd;
+  transform: translateY(-2px);
+}
+
+/* Info Section */
+.info-section {
+  background-color: white;
+  padding: 25px 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+  color: #444;
+  line-height: 1.5;
+}
+
+.info-section h2 {
+  margin-bottom: 15px;
+  color: #004080;
+}
+
+/* Footer */
+footer {
+  margin-top: 60px;
+  font-size: 0.9rem;
+  color: #888;
+}
